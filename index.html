@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hitster</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>HITSTER</h1>
+      <div id="status" class="status">Loading…</div>
+    </header>
+
+    <section id="login-view" hidden>
+      <p>Log in with your Spotify Premium account to start.</p>
+      <button id="login-btn" class="big">Log in with Spotify</button>
+    </section>
+
+    <section id="game-view" hidden>
+      <div id="player-name" class="player-name"></div>
+      <div id="counter" class="counter"></div>
+      <div class="card-wrap">
+        <div id="card" class="card">
+          <div class="face front">
+            <div id="note" class="note">♪</div>
+            <div id="play-state" class="play-state">Press Space to play</div>
+          </div>
+          <div class="face back">
+            <div id="reveal-year" class="year"></div>
+            <div id="reveal-title" class="title"></div>
+            <div id="reveal-artist" class="artist"></div>
+            <div id="reveal-country" class="country"></div>
+          </div>
+        </div>
+      </div>
+      <div class="controls">
+        <button id="btn-toggle"><kbd>Space</kbd> Play</button>
+        <button id="btn-back"><kbd>B</kbd> −30 s</button>
+        <button id="btn-forward"><kbd>F</kbd> +30 s</button>
+        <button id="btn-reveal"><kbd>R</kbd> Reveal</button>
+        <button id="btn-skip-song"><kbd>S</kbd> Skip song</button>
+        <button id="btn-prev"><kbd>P</kbd> Previous player</button>
+        <button id="btn-next"><kbd>N</kbd> Next player</button>
+        <button id="btn-skip"><kbd>K</kbd> Skip round</button>
+      </div>
+      <p id="warnings" class="warnings"></p>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+  <script src="https://sdk.scdn.co/spotify-player.js"></script>
+</body>
+</html>

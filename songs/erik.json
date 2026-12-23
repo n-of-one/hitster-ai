@@ -1,0 +1,15 @@
+{
+  "prompt": "het foute uur van Q-music, no Dutch songs, 1970-2000",
+  "songs": [
+    { "title": "I'm Too Sexy", "artist": "Right Said Fred", "year": 1991, "country": "UK" },
+    { "title": "Rasputin", "artist": "Boney M.", "year": 1978, "country": "Germany" },
+    { "title": "Coco Jamboo", "artist": "Mr. President", "year": 1996, "country": "Germany" },
+    { "title": "Agadoo", "artist": "Black Lace", "year": 1984, "country": "UK" },
+    { "title": "What Is Love", "artist": "Haddaway", "year": 1993, "country": "Germany" },
+    { "title": "Sugar Baby Love", "artist": "The Rubettes", "year": 1974, "country": "UK" },
+    { "title": "Lambada", "artist": "Kaoma", "year": 1989, "country": "France" },
+    { "title": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)", "artist": "Scatman John", "year": 1994, "country": "USA" },
+    { "title": "Funkytown", "artist": "Lipps Inc.", "year": 1979, "country": "USA" },
+    { "title": "The Final Countdown", "artist": "Europe", "year": 1986, "country": "Sweden" }
+  ]
+}

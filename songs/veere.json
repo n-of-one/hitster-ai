@@ -1,0 +1,18 @@
+{
+  "prompt": "songs from K3 movies, all years",
+  "songs": [
+    { "title": "Betoverd", "artist": "K3", "year": 2006, "movie": "K3 en het ijsprinsesje" },
+    { "title": "Ware liefde", "artist": "K3", "year": 2007, "movie": "K3 en de kattenprins" },
+    { "title": "Cake met chocolade", "artist": "K3", "year": 2006, "movie": "K3 en het ijsprinsesje" },
+    { "title": "Trouwen", "artist": "K3", "year": 2006, "movie": "K3 en het ijsprinsesje" },
+    { "title": "Prinses", "artist": "K3", "year": 2007, "movie": "K3 en de kattenprins" },
+    { "title": "Meisje in de spiegel", "artist": "K3", "year": 2006, "movie": "K3 en het ijsprinsesje" },
+    { "title": "Etiquetterap", "artist": "K3", "year": 2006, "movie": "K3 en het ijsprinsesje" },
+    { "title": "Dans van de farao", "artist": "K3", "year": 2020, "movie": "K3: Dans van de farao" },
+    { "title": "Waar zijn die engeltjes?", "artist": "K3", "year": 2012, "movie": "K3 Bengeltjes" },
+    { "title": "Liefde is overal", "artist": "K3", "year": 2017, "movie": "K3 Love Cruise" },
+    { "title": "Het lied van de zeemeermin", "artist": "K3", "year": 2024, "movie": "K3 en het lied van de zeemeermin" },
+    { "title": "Loko le!", "artist": "K3", "year": 2013, "movie": "K3 Dierenhotel" },
+    { "title": "Pina Colada", "artist": "K3", "year": 2017, "movie": "K3 Love Cruise" }
+  ]
+}

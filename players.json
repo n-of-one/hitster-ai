@@ -1,0 +1,7 @@
+[
+  { "name": "Floor", "prompt": "movie soundtracks",       "songs": "songs/floor.json", "used": "songs/used/floor.json" },
+  { "name": "Veere", "prompt": "songs from K3 movies, all years", "songs": "songs/veere.json", "used": "songs/used/veere.json" },
+  { "name": "Erik",  "prompt": "het foute uur van Q-music, no Dutch songs, 1970-2000", "songs": "songs/erik.json",  "used": "songs/used/erik.json" },
+  { "name": "Rona",  "prompt": "Oasis, Arctic Monkeys, Smashing Pumpkins, Metallica, Limp Bizkit, Nirvana, David Bowie, Fleetwood Mac, Muse, Beatles", "songs": "songs/rona.json",  "used": "songs/used/rona.json" },
+  { "name": "Laura", "prompt": "traditional balkan songs, no remakes, no english", "songs": "songs/laura.json", "used": "songs/used/laura.json" }
+]

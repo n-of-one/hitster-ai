@@ -1,0 +1,15 @@
+{
+  "prompt": "traditional balkan songs, no remakes, no english",
+  "songs": [
+    { "title": "Vino piju age Sarajlije", "artist": "Himzo Polovina", "year": 1976, "country": "Bosnia and Herzegovina" },
+    { "title": "Zaplakala e gorata", "artist": "Trio Bulgarka", "year": 1988, "country": "Bulgaria" },
+    { "title": "Omer beže na kuli seđaše", "artist": "Nada Mamula", "year": 1957, "country": "Serbia" },
+    { "title": "Vozila se po moru galija", "artist": "Klapa Cambi", "year": 2002, "country": "Croatia" },
+    { "title": "Mesechinko lyo greïlivka", "artist": "Le Mystère des Voix Bulgares", "year": 1975, "country": "Bulgaria" },
+    { "title": "Samarina", "artist": "Domna Samiou", "year": 1980, "country": "Greece" },
+    { "title": "Snijeg pade na behar, na voće", "artist": "Zehra Deović", "year": 1961, "country": "Bosnia and Herzegovina" },
+    { "title": "Mari Mariko", "artist": "Yanka Rupkina", "year": 1990, "country": "Bulgaria" },
+    { "title": "Duj Kalejaka (Dva crna oka)", "artist": "Šaban Bajramović", "year": 1977, "country": "Serbia" },
+    { "title": "Alten Mara", "artist": "Yanka Rupkina", "year": 1987, "country": "Bulgaria" }
+  ]
+}

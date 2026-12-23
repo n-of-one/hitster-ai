@@ -1,0 +1,15 @@
+{
+  "prompt": "Oasis, Arctic Monkeys, Smashing Pumpkins, Metallica, Limp Bizkit, Nirvana, David Bowie, Fleetwood Mac, Muse, Beatles",
+  "songs": [
+    { "title": "Starlight", "artist": "Muse", "year": 2006, "country": "UK" },
+    { "title": "Dreams", "artist": "Fleetwood Mac", "year": 1977, "country": "UK" },
+    { "title": "Rollin' (Air Raid Vehicle)", "artist": "Limp Bizkit", "year": 2000, "country": "USA" },
+    { "title": "Live Forever", "artist": "Oasis", "year": 1994, "country": "UK" },
+    { "title": "Space Oddity", "artist": "David Bowie", "year": 1969, "country": "UK" },
+    { "title": "Do I Wanna Know?", "artist": "Arctic Monkeys", "year": 2013, "country": "UK" },
+    { "title": "Nothing Else Matters", "artist": "Metallica", "year": 1991, "country": "USA" },
+    { "title": "Let It Be", "artist": "The Beatles", "year": 1970, "country": "UK" },
+    { "title": "Heart-Shaped Box", "artist": "Nirvana", "year": 1993, "country": "USA" },
+    { "title": "Tonight, Tonight", "artist": "The Smashing Pumpkins", "year": 1996, "country": "USA" }
+  ]
+}

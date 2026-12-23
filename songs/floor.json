@@ -1,0 +1,25 @@
+{
+  "prompt": "movie soundtracks",
+  "songs": [
+    { "title": "Mrs. Robinson", "artist": "Simon & Garfunkel", "year": 1968, "movie": "The Graduate" },
+    { "title": "Happy", "artist": "Pharrell Williams", "year": 2013, "movie": "Despicable Me 2" },
+    { "title": "Take My Breath Away", "artist": "Berlin", "year": 1986, "movie": "Top Gun" },
+    { "title": "Over the Rainbow", "artist": "Judy Garland", "year": 1939, "movie": "The Wizard of Oz" },
+    { "title": "Men in Black", "artist": "Will Smith", "year": 1997, "movie": "Men in Black" },
+    { "title": "Stayin' Alive", "artist": "Bee Gees", "year": 1977, "movie": "Saturday Night Fever" },
+    { "title": "Now We Are Free", "artist": "Hans Zimmer & Lisa Gerrard", "year": 2000, "movie": "Gladiator" },
+    { "title": "Goldfinger", "artist": "Shirley Bassey", "year": 1964, "movie": "Goldfinger" },
+    { "title": "Don't You (Forget About Me)", "artist": "Simple Minds", "year": 1985, "movie": "The Breakfast Club" },
+    { "title": "What Was I Made For?", "artist": "Billie Eilish", "year": 2023, "movie": "Barbie" },
+    { "title": "(Everything I Do) I Do It for You", "artist": "Bryan Adams", "year": 1991, "movie": "Robin Hood: Prince of Thieves" },
+    { "title": "Live and Let Die", "artist": "Paul McCartney & Wings", "year": 1973, "movie": "Live and Let Die" },
+    { "title": "Axel F", "artist": "Harold Faltermeyer", "year": 1984, "movie": "Beverly Hills Cop" },
+    { "title": "Lose Yourself", "artist": "Eminem", "year": 2002, "movie": "8 Mile" },
+    { "title": "Raindrops Keep Fallin' on My Head", "artist": "B.J. Thomas", "year": 1969, "movie": "Butch Cassidy and the Sundance Kid" },
+    { "title": "Into the Unknown", "artist": "Idina Menzel & AURORA", "year": 2019, "movie": "Frozen II" },
+    { "title": "Flashdance... What a Feeling", "artist": "Irene Cara", "year": 1983, "movie": "Flashdance" },
+    { "title": "A Whole New World", "artist": "Peabo Bryson & Regina Belle", "year": 1992, "movie": "Aladdin" },
+    { "title": "Footloose", "artist": "Kenny Loggins", "year": 1984, "movie": "Footloose" },
+    { "title": "Can't Stop the Feeling!", "artist": "Justin Timberlake", "year": 2016, "movie": "Trolls" }
+  ]
+}
