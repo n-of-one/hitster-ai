@@ -17,12 +17,14 @@ The app stays in Spotify's "development mode". That's fine: you (the owner) can 
 
 ## Run
 
+Requires [Node.js](https://nodejs.org/) 18 or newer (on Windows: `winget install OpenJS.NodeJS.LTS`).
+
 ```bash
-cd /home/erik/projects/hitster-ai
+cd hitster-ai
 npm start
 ```
 
-(No `npm install` needed. The server in `server.mjs` uses only Node's built-in modules.)
+(No `npm install` needed. The server in `server.mjs` uses only Node's built-in modules.) Setting up on a new computer with Claude Code? Claude reads `CLAUDE.md`, which has the full setup steps.
 
 Open **http://127.0.0.1:8888/** in Chrome or Firefox. Use `127.0.0.1`, not `localhost`, because it has to match the Redirect URI. Log in, and the game continues where you left off. A song is looked up on Spotify only when its turn comes (the next player's song is looked up in the background).
 
